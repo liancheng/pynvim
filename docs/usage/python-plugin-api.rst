@@ -117,7 +117,7 @@ Intensive computations should be done in a separate thread (or process),
 and ``vim.async_call`` can be used to send results back to Neovim.
 
 Some methods accept an ``async_`` keyword argument: ``vim.eval``,
-``vim.command``, ``vim.request`` as well as the ``vim.funcs``, ``vim.api` and
-``vim.lua``` wrappers.  When ``async_=True`` is passed the client will not wait
+``vim.command``, ``vim.request`` as well as the ``vim.funcs``, ``vim.api`` and
+``vim.lua`` wrappers.  When ``async_=True`` is passed the client will not wait
 for Neovim to complete the request (which also means that the return value is
 unavailable).
